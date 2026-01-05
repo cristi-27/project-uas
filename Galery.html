@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Halaman galery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+          body{
+            margin: auto;
+            padding: auto;
+            background-color: white; 
+        }
+         .nav {
+            background-color: bisque;
+            overflow: hidden;
+
+        }
+        .nav a{
+            text-decoration: none;
+            color: rgb(9, 109, 101);
+            padding: 14px 20px;
+            display: block;
+            float: left;
+        }
+        .nav a:hover{
+            color:blue;
+             background-color: rgb(145, 12, 52);
+
+        }
+        .active{
+            background-color: rgb(201, 174, 23);
+        }
+        #header{
+            width:  100%;
+            height: 400px;
+            background-color: bisque;
+            background-image: url(gambar/EXO-Banner.png);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .content{
+            width:  100%;
+            height: auto;
+            background-color:white;
+            padding: 20px;
+            box-sizing: border-box;
+        
+        }
+
+         .content p {
+            font-size: 20px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: black;
+            line-height: 1.8em;
+            text-align: justify;
+
+         }
+
+         .card-img-top {
+            height: 180px;
+            object-fit: cover;
+         }
+
+        video.card-img-top {
+            object-fit: cover;
+        }
+
+        #footer{
+            width:  100%;
+            height: 50px;
+            text-align: center;
+            color:azure;
+            background-color: rgb(53, 65, 56);
+            margin-left: auto;
+            margin-right: auto;
+
+        }
+    </style>
+  </head>
+  <body>
+    <div id="header"></div>
+
+    <div cclass="nav">
+         <a href="index.html">Home</a>
+        <a href="profile.html" >Profile</a>
+        <a href="galery.html"  class="active">Galery</a>
+        <a href="contact.html" >Contact</a>
+    </div>
+    
+    <div class="content">
+    <!----Content awal---->
+        <h1>EXO Comeback After Long Wait</h1>
+
+   <div class="container my-5">
+  <h2 class="text-center mb-4">MMA 2025 Galeri</h2>
+
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+    <div class="col">
+      <div class="card h-100 shadow">
+        <img src="gambar/EXO red carpet.jpg" class="card-img-top" alt="EXO Stage">
+        <div class="card-body">
+          <h5 class="card-title">EXO red carpet MMA 2025</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow">
+        <img src="gambar/exo 3.jpg" class="card-img-top" alt="EXO Stage">
+        <div class="card-body">
+          <h5 class="card-title">EXO live performance MMA 2025</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow">
+        <img src="gambar/exo 4.jpeg" class="card-img-top" alt="EXO Stage">
+        <div class="card-body">
+          <h5 class="card-title">EXO live performance MMA 2025</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow">
+        <img src="gambar/sehun 1.jpg" class="card-img-top" alt="EXO Stage">
+        <div class="card-body">
+          <h5 class="card-title">Sehun dan Kai performance "Love Shoot"</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100 shadow">
+        <img src="gambar/exo11.jpeg" class="card-img-top" alt="EXO Stage">
+        <div class="card-body">
+          <h5 class="card-title">EXO is comeback</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+  <div class="card h-100 shadow">
+    <video class="card-img-top" controls>
+      <source src="gambar/video recap.mp4" type="video/mp4">
+      Browser Anda tidak mendukung video.
+    </video>
+    <div class="card-body">
+      <h5 class="card-title">WE ARE ONE "EXO-L"</h5>
+      <p class="card-text">Recap performance MMA and fanmeeting 2025</p>
+    </div>
+  </div>
+</div>
+
+  </div>
+</div>
+<!---content akhir--->
+
+</div>
+    <div id="footer">
+        Copyright@_Theocristi Jelita Dodengo | 251011700242 | 01SIFP004
+    </div>
+
+
+     <!---JS Bootstrap--->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!---JS Waktu--->
+    <script>
+         var waktu = new Date();
+        document.write(waktu);
+        document.write("<br>")
+        var jam = waktu.getHours();
+        var menit = waktu.getMinutes();
+        document.write(jam);
+        document.write(":"+menit);
+        document.write("<br>");
+    </script>
+  </body>
+</html>
